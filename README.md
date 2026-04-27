@@ -1,0 +1,1 @@
+Designed and developed a Zomato Restaurants Analysis dashboard in Power BI to identify trends in restaurant locations, cuisines, ratings, and pricing, enabling data-driven insights into the food industry.
